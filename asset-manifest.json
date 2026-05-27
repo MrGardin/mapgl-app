@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mapgl-app/static/css/main.7f4dc822.css",
+    "main.js": "/mapgl-app/static/js/main.a14e5b51.js",
+    "index.html": "/mapgl-app/index.html",
+    "main.7f4dc822.css.map": "/mapgl-app/static/css/main.7f4dc822.css.map",
+    "main.a14e5b51.js.map": "/mapgl-app/static/js/main.a14e5b51.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f4dc822.css",
+    "static/js/main.a14e5b51.js"
+  ]
+}

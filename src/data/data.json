@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [43.9175, 56.265833] },
+      "properties": {
+        "id": 26,
+        "region": "Нижегородская область",
+        "address": "г Нижний Новгород, пер Райниса, 1",
+        "category": "Наезд на пешехода",
+        "datetime": "2015-01-01 01:00:00",
+        "severity": "Тяжёлый",
+        "dead_count": 0,
+        "injured_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [44.391944, 56.500833] },
+      "properties": {
+        "id": 58,
+        "region": "Семеновский район",
+        "address": "Семеновский район, Н.Новгород - Шахунья - Киров, 91км",
+        "category": "Столкновение",
+        "datetime": "2015-01-01 02:20:00",
+        "severity": "Легкий",
+        "dead_count": 0,
+        "injured_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [43.077364, 55.968587] },
+      "properties": {
+        "id": 62,
+        "region": "Павловский район",
+        "address": "г Павлово, ул Конопляная, 9",
+        "category": "Столкновение",
+        "datetime": "2015-01-01 02:30:00",
+        "severity": "Легкий",
+        "dead_count": 0,
+        "injured_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [43.12, 56.81] },
+      "properties": {
+        "id": 138,
+        "region": "Нижегородская область",
+        "address": "г Нижний Новгород, пр-кт Гагарина, 118",
+        "category": "Столкновение",
+        "datetime": "2015-01-01 05:40:00",
+        "severity": "Легкий",
+        "dead_count": 0,
+        "injured_count": 0
+      }
+    }
+  ]
+}

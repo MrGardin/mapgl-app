@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/mapgl-app/static/css/main.7f4dc822.css",
-    "main.js": "/mapgl-app/static/js/main.7f7ba3d0.js",
+    "main.js": "/mapgl-app/static/js/main.e5828783.js",
     "index.html": "/mapgl-app/index.html",
     "main.7f4dc822.css.map": "/mapgl-app/static/css/main.7f4dc822.css.map",
-    "main.7f7ba3d0.js.map": "/mapgl-app/static/js/main.7f7ba3d0.js.map"
+    "main.e5828783.js.map": "/mapgl-app/static/js/main.e5828783.js.map"
   },
   "entrypoints": [
     "static/css/main.7f4dc822.css",
-    "static/js/main.7f7ba3d0.js"
+    "static/js/main.e5828783.js"
   ]
 }
